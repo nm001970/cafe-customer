@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#171511" />
+  <meta name="description" content="منوی دیجیتال کافه؛ مشاهده محصولات و ثبت سفارش آنلاین" />
+  <title>کافه آروما | منوی دیجیتال</title>
+  <link rel="preload" as="image" href="assets/latte.webp" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement"><span class="announcement-dot"></span> قهوه تازه، حال خوب، تجربه‌ای به‌یادماندنی</div>
+
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="صفحه اصلی کافه آروما">
+      <span class="brand-mark" aria-hidden="true">☕</span>
+      <span class="brand-copy"><strong>کافه آروما</strong><small>CAFE AROMA</small></span>
+    </a>
+    <div class="header-meta">
+      <span class="open-indicator"><i></i> امروز پذیرای شما هستیم</span>
+      <button class="cart-trigger" id="headerCart" type="button" aria-label="مشاهده سبد خرید">
+        <span class="cart-icon" aria-hidden="true">▤</span><span class="cart-trigger-label">سبد خرید</span><b id="headerCartCount">۰</b>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow"><span></span> یک مکث خوش‌طعم در روز شما</span>
+        <h1>لحظه‌ای برای<br /><em>خودت</em> زندگی کن.</h1>
+        <p>از عطر قهوه تازه تا طعم دسرهای دست‌ساز؛ انتخاب کن، سفارش بده و از لحظه‌ات لذت ببر.</p>
+        <a class="hero-cta" href="#menu">مشاهده منو <span>←</span></a>
+        <div class="hero-footnote"><span class="tiny-star">✦</span> تهیه‌شده با عشق، سرو‌شده با وسواس</div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrap"><img src="assets/latte.webp" alt="لاته آرت تازه کافه" /></div>
+        <div class="hero-stamp"><span>AROMA</span><b>GOOD<br />COFFEE</b><small>GOOD MOOD</small></div>
+        <div class="hero-caption"><span class="caption-line"></span><span>THE ART OF COFFEE</span></div>
+        <span class="hero-sparkle sparkle-one">✳</span><span class="hero-sparkle sparkle-two">✦</span>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <div><span class="eyebrow"><span></span> انتخابی برای هر سلیقه</span><h2>منوی <em>ما</em></h2></div>
+        <p>هر چیزی که برای یک حال خوب لازم داری، اینجاست.</p>
+      </div>
+
+      <div class="menu-tools">
+        <div class="category-list" id="categories" aria-label="دسته‌بندی منو">
+          <button class="category active" data-category="all" type="button">همه <span>۰۸</span></button>
+          <button class="category" data-category="coffee" type="button">قهوه گرم <span>۰۴</span></button>
+          <button class="category" data-category="cold" type="button">نوشیدنی سرد <span>۰۲</span></button>
+          <button class="category" data-category="dessert" type="button">دسر <span>۰۱</span></button>
+          <button class="category" data-category="food" type="button">غذا و میان‌وعده <span>۰۱</span></button>
+        </div>
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="جست‌وجوی منو..." autocomplete="off" /><kbd>جست‌وجو</kbd></label>
+      </div>
+
+      <div class="menu-intro"><span class="gold-rule"></span><span id="resultLabel">پیشنهادهای محبوب ما</span><span class="gold-rule"></span></div>
+      <div class="product-grid" id="productGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden>محصولی با این مشخصات پیدا نشد.</div>
+    </section>
+
+    <section class="service-strip">
+      <div><span class="service-icon">✧</span><strong>مواد اولیه تازه</strong><small>انتخاب روزانه و باکیفیت</small></div>
+      <div><span class="service-icon">♨</span><strong>آماده‌سازی حرفه‌ای</strong><small>با دقت و عشق به جزئیات</small></div>
+      <div><span class="service-icon">◈</span><strong>سفارش آسان</strong><small>بدون انتظار برای منو</small></div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><div class="footer-brand">کافه آروما <span>✦</span></div><p>یک فنجان آرامش، درست همین‌جا.</p><small>© تمامی حقوق برای کافه آروما محفوظ است.</small></footer>
+
+  <button class="mobile-cart" id="mobileCart" type="button"><span>مشاهده سبد سفارش</span><b id="mobileCartTotal">۰ تومان</b><i id="mobileCartCount">۰</i></button>
+
+  <div class="overlay" id="cartOverlay" hidden>
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="drawer-head"><div><span class="eyebrow"><span></span> انتخاب‌های خوشمزه شما</span><h2 id="cartTitle">سبد <em>سفارش</em></h2></div><button class="icon-button" id="closeCart" type="button" aria-label="بستن">×</button></div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-empty" id="cartEmpty"><span>▤</span><strong>سبد شما هنوز خالی است</strong><p>از منو یک انتخاب خوش‌طعم داشته باش.</p><button class="text-action" id="continueShopping" type="button">بازگشت به منو ←</button></div>
+      <div class="cart-summary" id="cartSummary" hidden>
+        <div class="summary-row"><span>جمع سفارش</span><strong id="subtotal">۰ تومان</strong></div>
+        <div class="summary-row total"><span>مبلغ قابل پرداخت</span><strong id="total">۰ تومان</strong></div>
+        <button class="checkout-button" id="goCheckout" type="button">تکمیل و ثبت سفارش <span>←</span></button>
+        <small>هزینه نهایی پس از تأیید سفارش توسط کافه اعلام می‌شود.</small>
+      </div>
+    </aside>
+  </div>
+
+  <div class="overlay" id="checkoutOverlay" hidden>
+    <section class="checkout-modal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+      <div class="drawer-head"><div><span class="eyebrow"><span></span> فقط یک قدم تا ثبت سفارش</span><h2 id="checkoutTitle">اطلاعات <em>سفارش</em></h2></div><button class="icon-button" id="closeCheckout" type="button" aria-label="بستن">×</button></div>
+      <form id="checkoutForm">
+        <label class="form-field">شماره میز <input id="tableNumber" name="tableNumber" inputmode="numeric" placeholder="مثلاً ۱۲" required /></label>
+        <label class="form-field">نام شما <input id="customerName" name="customerName" placeholder="برای تحویل سفارش" required maxlength="60" /></label>
+        <label class="form-field">توضیحات سفارش <textarea id="orderNote" name="note" rows="3" placeholder="مثلاً شیر بدون لاکتوز، شکر جداگانه..."></textarea></label>
+        <div class="checkout-total"><span>مبلغ سفارش</span><strong id="checkoutTotal">۰ تومان</strong></div>
+        <button class="checkout-button" type="submit">ثبت سفارش <span>←</span></button>
+        <p class="form-hint">این نسخه نمایشی است؛ سفارش‌ها هنوز به سیستم باریستا ارسال نمی‌شوند.</p>
+      </form>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

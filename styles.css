@@ -65,7 +65,7 @@ button {
     display: flex;
     align-items: center;
     justify-content: space-between;
-    background: #fbf8f1;
+    background: #ff8100;
     border-bottom: 1px solid rgba(54, 44, 28, .07)
 }
 
@@ -1021,27 +1021,30 @@ h2 em {
     }
 
     .hero {
+            background-size: 321px 617px;
+        background-repeat: no-repeat;
         display: flex;
         flex-direction: column-reverse;
         gap: 28px;
-        padding: 28px 20px 47px;
+        padding: 28px 20px 14px;
         min-height: 0
     }
 
     .hero-visual {
-        max-width: 350px;
-        padding: 0 10px 17px 0
+        max-width: 2000px;
+        padding: 0 80px 17px 0;
+        margin-left: -15px;
     }
 
     .hero-image-wrap {
-        height: 265px;
+        height: 163px;
         border-width: 6px
     }
 
     .hero-stamp {
-        width: 88px;
-        height: 88px;
-        bottom: 42px;
+        width: 70px;
+        height: 70px;
+        bottom: 22px;
         left: 0
     }
 

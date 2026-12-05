@@ -1,14 +1,24 @@
 /* Demo customer menu. Set API_BASE_URL when the ordering API is ready. */
 const API_BASE_URL = "";
 const products = [
-  {id:'espresso',name:'اسپرسو',description:'قهوه خالص با کرمای غلیظ و عطر ماندگار',category:'coffee',price:80000,image:'assets/espresso.webp',tag:'کلاسیک'},
-  {id:'latte',name:'لاته',description:'اسپرسو دوبل با شیر بخار داده‌شده و لاته آرت',category:'coffee',price:120000,image:'assets/latte.webp',tag:'محبوب'},
-  {id:'americano',name:'آمریکانو',description:'اسپرسو و آب داغ؛ ساده، عمیق و متعادل',category:'coffee',price:95000,image:'assets/espresso.webp',tag:'پیشنهاد ما'},
-  {id:'iced-latte',name:'آیس لاته',description:'ترکیب خنک اسپرسو، شیر و یخ',category:'cold',price:135000,image:'assets/iced-latte.webp',tag:'خنک و دلچسب'},
-  {id:'matcha',name:'آیس ماچا',description:'ماچای ژاپنی با شیر و یخ؛ لطیف و متفاوت',category:'cold',price:145000,image:'assets/iced-matcha.webp',tag:'خاص'},
-  {id:'cheesecake',name:'چیزکیک شکلاتی',description:'چیزکیک دست‌ساز با لایه شکلات تلخ',category:'dessert',price:160000,image:'assets/cheesecake.webp',tag:'تازه'},
+  {id:'espresso',name:'اسپرسو دبل',description:'اسپرسو دبل',category:'coffee',price:120000,image:'assets/espresso.webp',tag:'اسپرسو دبل'},
+  {id:'latte',name:'لته',description:'لته',category:'coffee',price:290000,image:'assets/latte.webp',tag:'محبوب'},
+  {id:'latte_makiato',name:'لته ماکیاتو',description:'لته ماکیاتو',category:'coffee',price:290000,image:'assets/latte.webp',tag:'محبوب'},
+  {id:'americano',name:'آمریکانو',description:'آمریکانو',category:'coffee',price:200000,image:'assets/espresso.webp',tag:'پیشنهاد ما'},
+  {id:'cappuccino',name:'کاپوچینو',description:'کاپوچینو',category:'coffee',price:290000,image:'assets/latte.webp',tag:'پرفروش'},
+  {id:'coffe-gold',name:'نسکافه گلد',description:'نسکافه گلد',category:'coffee',price:290000,image:'assets/iced-latte.webp',tag:'خنک و دلچسب'},
+  {id:'tea',name:'چای',description:'چای',category:'tea',price:60000,image:'assets/iced-matcha.webp',tag:'خاص'},
+  {id:'masala-tea',name:'چای ماسالا با شکر',description:'چای ماسالا با شکر',category:'tea',price:290000,image:'assets/iced-matcha.webp',tag:'خاص'},
+  {id:'without-masala-tea',name:'چای ماسالا بدون شکر',description:'چای ماسالا بدون شکر',category:'tea',price:290000,image:'assets/iced-matcha.webp',tag:'خاص'},
+  {id:'crack-tea',name:' چای کرک',description:'چای کرک',category:'tea',price:290000,image:'assets/iced-matcha.webp',tag:'خاص'},
+  {id:'latte-karamel-tea',name:'چای لته کارامل',description:'چای لته کارامل',category:'tea',price:290000,image:'assets/iced-matcha.webp',tag:'خاص'},
+  {id:'hot-choocklet',name:'هات چاکلت',description:'هات چاکلت',category:'coffee',price:290000,image:'assets/cheesecake.webp',tag:'تازه'},
+  {id:'muka',name:'موکا',description:'موکا',category:'coffee',price:290000,image:'assets/cheesecake.webp',tag:'تازه'},
+  {id:'makiato-karamel',name:'کارامل ماکیاتو',description:'کارامل ماکیاتو',category:'coffee',price:290000,image:'assets/cheesecake.webp',tag:'تازه'},
+  {id:'coortado',name:'کورتادو',description:'کورتادو',category:'coffee',price:290000,image:'assets/cheesecake.webp',tag:'تازه'},
+  {id:'orange-whater',name:'آب پرتغال',description:'آب پرتغال',category:'freesh-whater',price:200000,image:'assets/cheesecake.webp',tag:'تازه'},
+  {id:'teramiso',name:'ترامیسو',description:'ترامیسو',category:'dessert',price:180000,image:'assets/cheesecake.webp',tag:'تازه'},
   {id:'sandwich',name:'ساندویچ گریل مرغ',description:'مرغ گریل‌شده، پنیر، سبزیجات تازه و سس مخصوص',category:'food',price:195000,image:'assets/sandwich.webp',tag:'سیرکننده'},
-  {id:'cappuccino',name:'کاپوچینو',description:'اسپرسو، شیر فوم‌دار و بافتی مخملی',category:'coffee',price:125000,image:'assets/latte.webp',tag:'پرفروش'}
 ];
 const categoryNames = {all:'پیشنهادهای محبوب ما',coffee:'قهوه‌های گرم',cold:'نوشیدنی‌های سرد',dessert:'دسرهای روز',food:'غذا و میان‌وعده'};
 const cart = new Map();

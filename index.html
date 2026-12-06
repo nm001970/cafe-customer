@@ -55,6 +55,8 @@
           <button class="category" data-category="cold" type="button">چای</button>
           <button class="category" data-category="dessert" type="button">دسر</button>
           <button class="category" data-category="food" type="button">غذا و میان‌وعده</button>
+          <button class="category" data-category="powder">محصولات وزنی</button>
+          <button class="category" data-category="honey">عسل</button>
         </div>
         <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="جست‌وجوی منو..." autocomplete="off" /><kbd>جست‌وجو</kbd></label>
       </div>
@@ -101,6 +103,73 @@
         <p class="form-hint">این نسخه نمایشی است؛ سفارش‌ها هنوز به سیستم باریستا ارسال نمی‌شوند.</p>
       </form>
     </section>
+  </div>
+
+  <div class="weight-overlay" id="weightOverlay" hidden>
+    <div class="weight-modal">
+
+      <button
+        type="button"
+        class="weight-close"
+        id="closeWeight"
+        aria-label="بستن"
+      >×</button>
+
+      <div class="weight-modal-header">
+        <span class="weight-icon">⚖</span>
+        <h2 id="weightProductName">انتخاب وزن</h2>
+        <p>مقدار موردنظر خود را بر حسب گرم وارد کنید</p>
+      </div>
+
+      <div class="weight-price-info">
+        <span>قیمت هر کیلوگرم</span>
+        <strong id="weightKgPrice">۰ تومان</strong>
+      </div>
+
+      <label for="weightInput" class="weight-label">
+        مقدار سفارش (گرم)
+      </label>
+
+      <div class="weight-input-wrapper">
+        <input
+          type="number"
+          id="weightInput"
+          inputmode="numeric"
+          pattern="[0-9]*"
+          min="1"
+          step="1"
+          placeholder="مثلاً 250"
+          autocomplete="off"
+        >
+        <span>گرم</span>
+      </div>
+
+      <div class="weight-presets">
+        <button type="button" data-weight="50">۵۰ گرم</button>
+        <button type="button" data-weight="100">۱۰۰ گرم</button>
+        <button type="button" data-weight="250">۲۵۰ گرم</button>
+        <button type="button" data-weight="500">۵۰۰ گرم</button>
+        <button type="button" data-weight="1000">۱ کیلوگرم</button>
+      </div>
+
+      <div class="weight-result">
+        <span>مبلغ سفارش</span>
+        <strong id="weightFinalPrice">۰ تومان</strong>
+      </div>
+
+      <button
+        type="button"
+        class="weight-submit"
+        id="confirmWeight"
+      >
+        افزودن به سبد خرید
+      </button>
+
+      <p class="weight-error" id="weightError" hidden>
+        حداقل مقدار سفارش ۱ گرم است.
+      </p>
+
+    </div>
   </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>

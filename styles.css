@@ -524,10 +524,11 @@ h2 em {
 
 .product-info p {
     margin: 0;
-    color: #9a9185;
+    color: #934c17;
     font-size: 10px;
     line-height: 1.9;
-    min-height: 35px
+    min-height: 35px;
+    font-weight: bolder;
 }
 
 .product-bottom {
@@ -1338,12 +1339,12 @@ h2 em {
     }
 
     .product-info p {
-        font-size: 9px;
+        font-size: 14px;
         min-height: 33px
     }
 
     .price {
-        font-size: 10px
+        font-size: 11px
     }
 
     .price small {

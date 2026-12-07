@@ -45,7 +45,7 @@ const products = [
   {id: 'honey',name: 'عسل',description: 'عسل گیشنیز دیابتی',category: 'honey',price: 1450000,unitType: 'weight',image: 'assets/15464.jpg',tag: 'محصول ویژه'},
 
 ];
-const categoryNames = {all:'پیشنهادهای محبوب ما',coffee:'قهوه‌های گرم',cold:'نوشیدنی‌های سرد',dessert:'دسرهای روز',food:'غذا و میان‌وعده',powder: 'محصولات وزنی',honey: 'محصولات عسل'};
+const categoryNames = {all:'پیشنهادهای محبوب ما',coffee:'قهوه‌های گرم',tea:'چای',dessert:'دسرهای روز',food:'غذا و میان‌وعده',powder: 'محصولات وزنی',honey: 'محصولات عسل'};
 const cart = new Map();
 const $ = (selector) => document.querySelector(selector);
 const money = (value) => `${new Intl.NumberFormat('fa-IR').format(value)} تومان`;
